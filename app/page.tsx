@@ -1,11 +1,10 @@
-import React from "react";
+import { RequireAdmin } from "@/components/app-shell";
+import { Dashboard } from "@/components/dashboard";
 
-const Home = () => {
+export default function Page() {
   return (
-    <section>
-      <h1>Home</h1>
-    </section>
+    <RequireAdmin>
+      <Dashboard />
+    </RequireAdmin>
   );
-};
-
-export default Home;
+}
